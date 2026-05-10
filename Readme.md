@@ -1,5 +1,5 @@
 # 💫 Hi 👋, I'm Amitosh Kashyap  
-**AI Data Engineer | Data Engineer | Product Analyst | Gen AI | LLM | RAG**
+**MERN-Stack Developer**
 
 📩 Email Me 👉 ✉️ **amitoshkashyap@gmail.com** for collaboration, projects, or opportunities 
 
