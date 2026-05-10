@@ -1,7 +1,7 @@
-# 💫 Hi 👋, I'm Tushar Kashyap  
+# 💫 Hi 👋, I'm Amitosh Kashyap  
 **AI Data Engineer | Data Engineer | Product Analyst | Gen AI | LLM | RAG**
 
-📩 Email Me 👉 ✉️ **tushar_kashyap@outlook.com** for collaboration, projects, or opportunities  
+📩 Email Me 👉 ✉️ **amitoshkashyap@gmail.com** for collaboration, projects, or opportunities 
 
 ---
 
@@ -19,8 +19,7 @@
 
 ## 🌐 Connect With Me  
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Tushar%20Kashyap-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tusharkz)  
-[![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tushar_kashyap@outlook.com)
+[![LinkedIn](https://www.linkedin.com/in/amitosh-kashyap-91662b203/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BZNGGa5FFRUacRSE1m1H%2BEw%3D%3D)
 
 ---
 
