@@ -7,13 +7,13 @@
 
 ## 🚀 About Me  
 
-- 🔭 **Currently working on:** Agentic AI workflows & enterprise data platforms  
-- 🌱 **Currently learning:** Advanced LLM orchestration, multi-agent systems  
-- 👯 **Looking to collaborate on:** Data Engineering, Gen AI, and BI projects  
-- 🤔 **Looking for help with:** Scaling AI systems for production  
-- 💬 **Ask me about:** Databricks, PySpark, Power BI, RAG, LLMs  
-- 📫 **Reach me at:** tushar_kashyap@outlook.com  
-- ⚡ **Fun fact:** I turn messy data into business decisions 🚀  
+- 💻 Currently working on: Building scalable E-commerce web applications using React.js & MERN stack
+- 📚 Currently learning: Advanced React patterns, performance optimization, and full-stack architecture 
+- 🤝 Looking to collaborate on: Frontend, MERN stack, and real-world web application projects  
+- 🔍 Looking for help with: Scaling applications, system design, and production-level deployments  
+- 💬 Ask me about: React.js, JavaScript, API Integration, Authentication, CI/CD, Responsive Design
+- 📫 **Reach me at:** amitoshkashyap@gmail.com
+- ⚡ Fun fact: I turn ideas into fast, responsive, and user-friendly web applications 🚀
 
 ---
 
@@ -25,20 +25,26 @@
 
 ## 🧠 Professional Summary  
 
-Results-driven **AI Data Engineer with 5+ years of experience** building scalable data pipelines, BI systems, and AI-powered analytics platforms.  
+Results-driven Frontend Developer (MERN Stack) with hands-on experience building scalable, responsive, and high-performance web applications, including E-commerce platforms.
 
-✔ Expertise in **Databricks, PySpark, Power BI, SQL, Azure**  
-✔ Strong focus on **LLM, RAG, and AI Agent workflows**  
-✔ Proven ability to deliver **high-performance, production-grade systems**  
+✔ Expertise in React.js, JavaScript, HTML, CSS, Tailwind, REST APIs
+✔ Strong focus on UI/UX, performance optimization, and reusable component architecture
+✔ Experience with authentication systems, admin dashboards, and payment integration
+✔ Familiar with CI/CD pipelines, Agile workflows, and deployment strategies
+✔ Leveraging AI tools (Claude Haiku) to accelerate development and improve productivity  
 
 ---
 
 ## 💼 Core Impact  
 
-- 🚀 Processed **500M+ records** using distributed data pipelines  
-- ⚡ Reduced runtime from **8–9 hrs → 1–2 hrs (~75% optimization)**  
-- 📊 Improved dashboard performance by **40%**  
-- 🤖 Built **AI-powered insight systems with citation-backed outputs**  
+- 🚀 Built a complete E-commerce web application with user authentication, product management, and admin dashboard
+⚡ Improved application performance using lazy loading, code splitting, and optimization techniques
+🔗 Integrated REST APIs for dynamic data rendering and seamless frontend-backend communication
+💳 Implemented secure payment gateway integration for real-world transactions
+📱 Developed fully responsive UI, improving user experience across mobile, tablet, and desktop
+🛠️ Structured codebase using reusable components, improving scalability and maintainability
+🔄 Set up CI/CD pipelines and deployed applications to production environments
+🧪 Handled form validation, error states, and edge cases for robust user experience  
 
 ---
 
@@ -47,26 +53,8 @@ Results-driven **AI Data Engineer with 5+ years of experience** building scalabl
 ### 🔹 Sr. AI Data Engineer | GEO (McSquared.ai)  
 - Built **agentic AI workflows** for brand visibility in LLM ecosystems  
 - Designed **FastAPI services** for orchestration (prompts, personas, topics)  
-- Delivered **automated insight + gap analysis systems**  
-
-### 🔹 Sr. Data Engineer | FIFA (Stagwell)  
-- Developed **real-time social intelligence pipelines**  
-- Processed **200M+ records using Databricks & PySpark**  
-- Optimized performance using **AQE, caching, partitioning**  
-
-### 🔹 Sr. Data Analyst | MARS Veterinary (DataVista BI/AI)  
-- Owned **end-to-end Power BI lifecycle**  
-- Built **advanced DAX KPIs & semantic models**  
-- Improved report speed by **~40%**  
-
-### 🔹 Data Engineer | ID Graph (Stagwell)  
-- Built **identity resolution pipelines (UUID-based)**  
-- Processed **500M+ records for segmentation systems**  
-
-### 🔹 Data Analyst | Formula One (Connplex)  
-- Delivered **product analytics dashboards**  
-- Automated **data refresh pipelines**  
-
+- Delivered **automated insight + gap analysis systems**
+  
 ---
 
 ## 🛠️ Tech Stack  
