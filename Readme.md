@@ -37,7 +37,7 @@ Results-driven Frontend Developer (MERN Stack) with hands-on experience building
 
 ## 💼 Core Impact  
 
-- 🚀 Built a complete E-commerce web application with user authentication, product management, and admin dashboard
+🚀 Built a complete E-commerce web application with user authentication, product management, and admin dashboard
 ⚡ Improved application performance using lazy loading, code splitting, and optimization techniques
 🔗 Integrated REST APIs for dynamic data rendering and seamless frontend-backend communication
 💳 Implemented secure payment gateway integration for real-world transactions
@@ -81,11 +81,12 @@ Results-driven Frontend Developer (MERN Stack) with hands-on experience building
 
 ## 🏆 Certifications  
 
-- 🎓 Microsoft Certified: **PL-300 (Power BI)**  
-- 🎓 Microsoft Certified: **AZ-900 (Azure Fundamentals)**  
-- 🎓 Microsoft Certified: **DP-700 (Fabric Data Engineer)**  
-- 🎓 Databricks Certified: **Gen AI Engineer Associate**  
-- 🎓 Databricks Certified: **Data Engineer Professional (In Progress)**  
+- 🎓 Internshala: Data Structure and Algorithms
+- 🎓 Internshala: JavaScript
+- 🎓 Internshala: HTML & CSS
+- 🎓 Internshala: Git & GitHub
+- 🎓 Udemy: MERN Stack development  
+- 🎓 Top career computers: Website design & Development
 
 ---
 
@@ -104,19 +105,6 @@ Results-driven Frontend Developer (MERN Stack) with hands-on experience building
 </div>
 
 ---
-
-## 🔝 Top Contributed Repo  
-
-![](https://github-contributor-stats.vercel.app/api?username=tusharkz&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
 ---
 
-## ✨ Current Focus  
-
-- 🔥 Agentic AI for enterprise automation  
-- ⚡ Lakehouse architecture at scale  
-- 📊 BI + AI combined decision systems  
-
----
-
-⭐️ From [Tushar Kashyap](https://github.com/tusharkz)
+⭐️ From [Amitosh Kashyap](https://github.com/Amitosh15)
