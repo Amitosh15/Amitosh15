@@ -19,7 +19,7 @@
 
 ## 🌐 Connect With Me  
 
-[![LinkedIn](https://www.linkedin.com/in/amitosh-kashyap-91662b203/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BZNGGa5FFRUacRSE1m1H%2BEw%3D%3D)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amitosh-kashyap-91662b203/)
 
 ---
 
