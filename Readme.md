@@ -25,12 +25,12 @@
 
 ## 🧠 Professional Summary  
 
-Results-driven Frontend Developer (MERN Stack) with hands-on experience building scalable, responsive, and high-performance web applications, including E-commerce platforms.
+Results-driven MERN Stack with hands-on experience building responsive, and high-performance web applications, including E-commerce platforms.
 
 ✔ Expertise in React.js, JavaScript, HTML, CSS, Tailwind, REST APIs
 ✔ Strong focus on UI/UX, performance optimization, and reusable component architecture
 ✔ Experience with authentication systems, admin dashboards, and payment integration
-✔ Familiar with CI/CD pipelines, Agile workflows, and deployment strategies
+✔ Familiar with CI/CD pipelines
 ✔ Leveraging AI tools (Claude Haiku) to accelerate development and improve productivity  
 
 ---
@@ -50,36 +50,23 @@ Results-driven Frontend Developer (MERN Stack) with hands-on experience building
 
 ## 🏢 Experience  
 
-### 🔹 Sr. AI Data Engineer | GEO (McSquared.ai)  
-- Built **agentic AI workflows** for brand visibility in LLM ecosystems  
-- Designed **FastAPI services** for orchestration (prompts, personas, topics)  
-- Delivered **automated insight + gap analysis systems**
+### 🔹
+- MERN Stack developer with 6 months of hands-on internship experience. Skilled in developing
+  responsive and user-friendly web applications using MongoDB, Express.js, React.js, and Node.js
   
 ---
 
-## 🛠️ Tech Stack  
-
-### 💻 Data & Engineering  
-### Tech Stack
-
+### Tech Stack & Tools
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-
-### 📊 BI & Analytics  
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-
-### 🤖 AI / Gen AI  
-![LLM](https://img.shields.io/badge/LLM-000000?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-FF6F00?style=for-the-badge)
-
-### ☁️ Cloud & DevOps  
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-
----
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![GitHub Actions / CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+![Claude AI](https://img.shields.io/badge/Claude_AI-D97706?style=for-the-badge&logo=anthropic&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
 
 ## 🏆 Certifications  
 
@@ -89,22 +76,6 @@ Results-driven Frontend Developer (MERN Stack) with hands-on experience building
 - 🎓 Internshala: Git & GitHub
 - 🎓 Udemy: MERN Stack development  
 - 🎓 Top career computers: Website design & Development
-
----
-
-## 📊 GitHub Stats  
-
-![](https://github-readme-stats.vercel.app/api?username=tusharkz&theme=dark&hide_border=false&include_all_commits=true&count_private=true)  
-![](https://github-readme-streak-stats.herokuapp.com/?user=tusharkz&theme=dark&hide_border=false)  
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=tusharkz&theme=dark&hide_border=false&layout=compact)
-
----
-
-## 🐍 Contribution Graph  
-
-<div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="snake animation" />
-</div>
 
 ---
 ---
