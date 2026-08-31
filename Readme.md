@@ -10,7 +10,7 @@
 - 💻 Currently working on: Building scalable E-commerce web applications using React.js & MERN stack
 - 📚 Currently learning: Advanced React patterns, performance optimization, and full-stack architecture 
 - 🤝 Looking to collaborate on: Frontend, MERN stack, and real-world web application projects  
-- 🔍 Looking for help with: Scaling applications, system design, and production-level deployments  
+- 🔍 Looking for help with: Scaling applications, system design, and production-level deployments
 - 💬 Ask me about: React.js, JavaScript, API Integration, Authentication, CI/CD, Responsive Design
 - 📫 **Reach me at:** amitoshkashyap@gmail.com
 - ⚡ Fun fact: I turn ideas into fast, responsive, and user-friendly web applications 🚀
@@ -60,7 +60,7 @@ Results-driven Frontend Developer (MERN Stack) with hands-on experience building
 ## 🛠️ Tech Stack  
 
 ### 💻 Data & Engineering  
-![Databricks](https://img.shields.io/badge/Databricks-EF3E42?style=for-the-badge&logo=databricks&logoColor=white)
+![Databricks]([https://img.shields.io/badge/Databricks-EF3E42?style=for-the-badge&logo=databricks&logoColor=white](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdKnA-wAJeDl5JOMbHC0Wx0vskzrsmUIW7qqfC6pfI5w&s=10))
 ![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 
