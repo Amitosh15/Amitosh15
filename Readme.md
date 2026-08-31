@@ -60,9 +60,11 @@ Results-driven Frontend Developer (MERN Stack) with hands-on experience building
 ## 🛠️ Tech Stack  
 
 ### 💻 Data & Engineering  
-![Databricks]([https://img.shields.io/badge/Databricks-EF3E42?style=for-the-badge&logo=databricks&logoColor=white](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdKnA-wAJeDl5JOMbHC0Wx0vskzrsmUIW7qqfC6pfI5w&s=10))
-![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+### Tech Stack
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
 ### 📊 BI & Analytics  
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
